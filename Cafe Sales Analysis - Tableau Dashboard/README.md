@@ -2,17 +2,21 @@
 
 ## Overview
 
-An interactive Tableau dashboard for exploring and analyzing cafe sales performance.
+An interactive Tableau dashboard designed to explore Bean Cafe's sales performance and present key business insights through data visualization.
 
-## Dashboard
+## Dashboard Preview
 
-[**View the Interactive Dashboard on Tableau Public**](https://public.tableau.com/app/profile/abdullah.ahmed6826/viz/CafeSalesAnalysisTableaudashboard/BeanCafeDashboard)
+![Bean Cafe Sales Dashboard](P4.png)
 
-## Tools
+## Interactive Dashboard
+
+[**Explore the Interactive Dashboard on Tableau Public**](https://public.tableau.com/app/profile/abdullah.ahmed6826/viz/CafeSalesAnalysisTableaudashboard/BeanCafeDashboard)
+
+## Tools & Technologies
 
 - Tableau
 - Tableau Public
 
 ---
 
-*This repository entry documents the published Tableau dashboard. The interactive visualization is hosted on Tableau Public.*
+*The dashboard preview is included in this repository. Use the Tableau Public link above to interact with the live visualization.*
