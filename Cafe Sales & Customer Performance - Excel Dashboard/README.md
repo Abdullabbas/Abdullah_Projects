@@ -1,18 +1,20 @@
 # Cafe Sales & Customer Performance Dashboard
 
 <p align="center">
-  <strong>Excel Dashboard · GDG on Campus CIC · Data Analysis</strong>
+  <strong>Excel Dashboard · GDG on Campus CIC · Team Project</strong>
 </p>
 
 <p align="center">
-  An interactive sales dashboard built to explore cafe performance across products, categories, branches, customers, and monthly trends.
+  An interactive sales dashboard exploring cafe performance across products, categories, branches, customers, and monthly trends.
 </p>
 
 ---
 
 ## Project Overview
 
-This project presents a consolidated view of cafe sales performance. The dashboard brings key business indicators and supporting visualizations together in one place, helping users monitor revenue, understand product demand, compare branch performance, and explore customer ordering patterns.
+This dashboard was developed as a **team project** during GDG on Campus CIC. It brings key business indicators and supporting visualizations together in one place, helping users monitor revenue, understand product demand, compare branch performance, and explore customer ordering patterns.
+
+**This is a collaborative team deliverable, not an individual project.** The dashboard represents the combined effort and contributions of the team.
 
 ## Dashboard Highlights
 
@@ -42,6 +44,7 @@ This project presents a consolidated view of cafe sales performance. The dashboa
 - KPI Reporting
 - Interactive Dashboard Design
 - Business Performance Analysis
+- Team Collaboration
 
 ## Dashboard Preview
 
@@ -52,7 +55,8 @@ The dashboard is organized as a single-page analytical view, with filters on the
 | Detail | Information |
 |---|---|
 | Program | GDG on Campus CIC |
-| Project Type | Final Excel Dashboard |
+| Project Type | Collaborative Team Project |
+| Deliverable | Final Excel Dashboard |
 | Domain | Sales & Customer Analytics |
 | Platform | Microsoft Excel |
 
@@ -65,5 +69,5 @@ The Excel workbook and its supporting preview image will be added to this projec
 ---
 
 <p align="center">
-  <sub>Created as a data analysis and dashboarding project for GDG on Campus CIC.</sub>
+  <sub>Developed collaboratively by the GDG on Campus CIC project team.</sub>
 </p>
